@@ -1,0 +1,28 @@
+# Secrets and local configuration - never commit these
+.env
+.env.*
+!.env.example
+local.properties
+application-local.properties
+
+# Backend
+reloop-backend/target/
+reloop-backend/uploads/
+*.class
+*.log
+.mvn/wrapper/maven-wrapper.jar
+
+# Frontend
+reloop-frontend/node_modules/
+reloop-frontend/dist/
+
+# IDE and OS
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+*.iml
+.DS_Store
+Thumbs.db

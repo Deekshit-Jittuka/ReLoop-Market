@@ -1,0 +1,16 @@
+# Copy this file to local.properties (it is git-ignored) and fill in your own values.
+# Spring Boot loads it automatically when it is in the folder you start the backend from.
+
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+# spring.datasource.username=root
+# spring.datasource.url=jdbc:mysql://localhost:3306/reloop_market?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+
+# At least 32 characters. Keep this secret and never commit it.
+reloop.jwt.secret=CHANGE_ME_TO_A_LONG_RANDOM_STRING_OF_32_PLUS_CHARS
+
+# Controlled Network Verifier account (created at startup if it does not exist)
+reloop.verifier.email=verifier@reloop.demo
+reloop.verifier.password=CHANGE_ME_Verifier@1234
+
+# Set to false to start with an empty database (categories and verifier are still created)
+reloop.seed.demo-data=true
